@@ -1,0 +1,29 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: Measuring Perceptions of Shares of Groups"
+authors:
+  - given-names: "Doug"
+    family-names: "Ahler"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+repository-code: "https://github.com/soodoku/partisan_shares"
+url: "https://gsood.com/research/measuring-perceptions-of-numerical-strength-of-salient-and-stereotypical-groups/"
+preferred-citation:
+  type: generic
+  title: "Measuring Perceptions of Shares of Groups"
+  authors:
+    - given-names: "Doug"
+      family-names: "Ahler"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+  collection-title: "Misinformation and Mass Audiences"
+  collection-type: book
+  publisher:
+    name: "University of Texas Press"
+  start: "71"
+  end: "90"
+  year: 2018
+  doi: "10.7560/314555-006"
+  url: "https://doi.org/10.7560/314555-006"
