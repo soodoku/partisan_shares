@@ -19,3 +19,13 @@ test_that("results prose contains no hand-typed decimals other than significance
   decimals <- unlist(regmatches(body, gregexpr("[^\\\\{A-Za-z][0-9]+\\.[0-9]+", body)))
   expect_length(decimals, 0)
 })
+
+test_that("the base-rate claim counts overestimates and identifies the exception", {
+  rates <- read_table("base_rates.csv")
+  above <- rates$perceived_base_rate > rates$true_base_rate
+  expect_equal(sum(above), 7)
+  expect_equal(rates$item[!above], "southern")
+  expect_setequal(rates$item[rates$did < 0], c("black", "evangelical"))
+  expect_true("\\newcommand{\\baseAboveCount}{seven}" %in% macros)
+  expect_true(any(grepl("\\baseAboveCount{}", tex, fixed = TRUE)))
+})
