@@ -64,13 +64,16 @@ Study~1, fielded in November 2014 (\nStudyOne{} respondents), was designed to te
 
 Study~2, fielded on July 31, 2016 (\nStudyTwo{} respondents across the two experiments analyzed here), asked about the same eight party groups and also about the percentage of U.S. residents born abroad \citep{alba2005}, the percentage of poor Americans who are Black \citep{gilens1996}, and the percentage of American men and women who drink diet soda. Respondents were randomly assigned either to a timing experiment or to a wording experiment.\footnote{The same survey carried a third experiment, on how information about base rates and group composition shapes these perceptions, reported in \citet{ahler2022typecast}. Its respondents are excluded from the analyses here; their data are in the replication files.}
 
-Accuracy is measured against population benchmarks (Table~\ref{tab:benchmarks}). Six of the party shares and the corresponding population base rates come from the weighted 2012 American National Election Study \citep{anes2012}, coded as in \citet{ahler2018}; the religious groups come from \citet{pew2012nones}. The foreign-born share, \immTruth\%, is the 2014 American Community Survey estimate \citep{pew2016immigrants}, the latest when Study~2 was fielded, and the share of the poor who are Black, \poorTruth\%, comes from the 2014 Current Population Survey \citep{census2015}.
+Accuracy is measured against population benchmarks (Table~\ref{tab:benchmarks}). Six of the party shares and the corresponding population base rates come from the weighted 2012 American National Election Study \citep{anes2012}, coded as in \citet{ahler2018}; the benchmarks for the two religious groups draw on \citet{pew2012nones} and \citet{ahler2018}. The foreign-born share, \immTruth\%, is the 2014 American Community Survey estimate \citep{pew2016immigrants}, the latest when Study~2 was fielded, and the share of the poor who are Black, \poorTruth\%, comes from the 2014 Current Population Survey \citep{census2015}.
 
 \paragraph{Timing.} In Study~2, \nTiming{} respondents were randomly assigned to a time-pressure condition, with 10 seconds to answer each item, or a time-requirement condition, in which the question stayed on screen for 15 seconds before they could answer. Respondents were told about the timed section beforehand. Each saw four of the eight party items, drawn at random, plus the foreign-born and poverty items, one per screen. Screenshots are in the appendix. Page timers show that both manipulations held: under time pressure the median screen took \fastMedian{} seconds and \fastOver{} of \fastPages{} ran past 11 seconds; with the time requirement the median was \slowMedian{} seconds and \slowUnder{} of \slowPages{} screens were submitted in under 15.
 
 \paragraph{Sum to 100.} In Study~1, respondents in the sum-to-100 condition estimated the share of the party-stereotypical group together with complementary, mutually exclusive groups. For example, they estimated the percentage of Republicans who are evangelical, mainline Protestant, Catholic, and of another or no religion, and an on-screen counter kept the total at 100. Each answered for one party's four groups.
 
-\paragraph{Wording.} In Study~2, \nWording{} respondents answered items worded either ``Out of every 100 [Democrats], how many do you think are [Black]?'' or ``What percentage of [Democrats] do you think are [Black]?'' Following \citet{sides2007b}, we expected ``Out of every 100'' to make the denominator more salient. Wording was randomized separately for the block of party items, the foreign-born item, and the poverty item.
+\begingroup
+\emergencystretch=2em
+\paragraph{Wording.} In Study~2, \nWording{} respondents answered items worded either ``Out of every 100 [Democrats], how many do you think are [Black]?'' or ``What percentage of [Democrats] do you think are [Black]?'' Following \citet{sides2007b}, we expected ``Out of every 100'' to make the denominator more salient. Wording was randomized separately for the block of party items, the foreign-born item, and the poverty item.\par
+\endgroup
 
 \paragraph{Incentives.} In Study~1, respondents in the incentives condition received an extra five cents, a fifth of the 25-cent payment for the survey, for each answer within five points of the truth. With eight items, they could nearly triple their pay.
 
@@ -109,13 +112,13 @@ A separate MTurk survey from April 2014 \citep{ahler2018} offers observational e
 
 \subsection{Beliefs about related quantities}
 
-Valid reports can still be hard to interpret. In Study~1 respondents overestimated the population share of every party-stereotypical group, most of all for small groups. Gay, lesbian, and bisexual Americans are \lgbBaseTrue\% of adults in the 2012 ANES; respondents put them at \lgbBasePerceived\%. People earning more than \$250,000 a year are \richBaseTrue\%; respondents said \richBasePerceived\%. They put Black Americans at \blackBasePerceived\%, against \blackBaseTrue\%, consistent with \citet{wong2007}.
+Valid reports can still be hard to interpret. In Study~1 respondents on average overestimated the population shares of \baseAboveCount{} of the eight party-stereotypical groups. The exception was Southerners, whom respondents put at \southBasePerceived\% of adults, against \southBaseTrue\% in the 2012 ANES. Gay, lesbian, and bisexual Americans are \lgbBaseTrue\% of adults in the 2012 ANES; respondents put them at \lgbBasePerceived\%. People earning more than \$250,000 a year are \richBaseTrue\%; respondents said \richBasePerceived\%. They put Black Americans at \blackBasePerceived\%, against \blackBaseTrue\%, consistent with \citet{wong2007}.
 
 Respondents also put each group's share in its associated party above their own estimate of its population share (Table~\ref{tab:baserates}). The difference is significant at $p<0.05$ for \gapSigCount{} of the eight groups; it is not for Black Democrats or for atheist and agnostic Democrats. The difference-in-differences asks whether people overestimate a group's share in the party by more than they overestimate its share in the population:
 \[
 \bigl(\text{perceived}_{\text{party}} - \text{true}_{\text{party}}\bigr) - \bigl(\text{perceived}_{\text{population}} - \text{true}_{\text{population}}\bigr).
 \]
-A positive value means the error is concentrated in the party estimate, implicating party stereotypes rather than a misjudged base rate. The estimate is significantly positive for \ddPosCount{} of the eight groups and significantly negative for \ddNegCount. For Black Democrats it is \ddBlack{} (95\% CI \ddBlackLo{} to \ddBlackHi): respondents overestimate the Black share of the population by more than the Black share of Democrats, though the difference is not significant at the 5\% level.
+A positive value means the signed error is larger for the party estimate. In separate tests treating the benchmarks as fixed, the estimate is significantly positive for \ddPosCount{} of the eight groups and significantly negative for \ddNegCount. The two negative estimates are for evangelical Republicans and Black Democrats. For Black Democrats it is \ddBlack{} (95\% CI \ddBlackLo{} to \ddBlackHi): respondents overestimate the Black share of the population by more than the Black share of Democrats, though the difference is not significant at the 5\% level.
 
 The base-rates experiment gives a cleaner test. If ignorance of base rates drove the overestimates, starting the sliders at the base rate should lower them. Instead, signed error rose by \brEffect{} points (95\% CI \brLo{} to \brHi), and estimates rose for \brItemsUp{} items. Two readings fit. Respondents may neglect base rates, judging party composition by how typical a trait is of the party. Or they may infer that a researcher who shows them the population share expects the party share to differ from it, and adjust upward from the anchor. The experiment cannot separate the two, but either way, supplying base rates does not reduce bias.
 
@@ -154,7 +157,7 @@ This version corrects the chapter published in \emph{Misinformation and Mass Aud
 
 \begin{table}[htbp]
 \centering
-\caption{Benchmarks. True shares for the party items are among identifiers and leaners. Population base rates are the groups' shares among all adults, from the same source.}
+\caption{Benchmarks. True shares for the party items are among identifiers and leaners. Population base rates refer to all adults. The evangelical benchmarks refer to White evangelical Protestants, a narrower group than the survey label suggests.}
 \label{tab:benchmarks}
 {\TableStyle\input{../tabs/benchmarks.tex}}
 \end{table}

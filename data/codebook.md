@@ -70,3 +70,16 @@ coded as in Ahler and Sood (2018, *JOP*).
 
 Benchmarks not computed from the ANES, one row per `item` and `quantity` (`party_share`,
 `base_rate` or `population_share`), with `source` and `note`.
+
+Six of the eight pairs of party and population shares use the weighted 2012
+ANES. For atheists and agnostics, the calculation using Pew estimates is
+given in the benchmark file. For White evangelical Protestants,
+[Pew's 2012 report](https://www.pewresearch.org/2012/10/09/nones-on-the-rise/)
+gives 19% of adults. Its [table on party affiliation](https://www.pewresearch.org/wp-content/uploads/sites/7/2012/10/NonesOnTheRise-full.pdf#page=28)
+reports 34% among Republican and Republican-leaning registered voters. We
+retain 34.3% from [Ahler and Sood, Table OA 1.9](https://gsood.com/research/papers/partisanComposition.pdf#page=43).
+The [original analysis](https://github.com/soodoku/partisan_heads/blob/d586407/scripts/01_pcomp_replication_main.do#L78-L93)
+also uses 34.3% and identifies the group as White evangelicals. The
+[codebook](https://github.com/soodoku/partisan_heads/blob/d586407/codebook.txt#L57)
+labels the survey item “Evangelical Christian” without the racial restriction.
+This difference in definitions may account for part of the gap.
