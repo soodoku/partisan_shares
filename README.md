@@ -73,11 +73,11 @@ make check     # analysis, figures, tables, manuscript, lint, tests
 
 ## 🔗 Adjacent Repositories
 
-- [soodoku/partisan_identity](https://github.com/soodoku/partisan_identity)
+- [soodoku/partisan_typecast](https://github.com/soodoku/partisan_typecast) — Replication materials for "Typecast: A Routine Mental Shortcut Causes Party Stereotyping" \(Political Behavior, 2023\)
+- [soodoku/partisan_heads](https://github.com/soodoku/partisan_heads) — Replication materials for "The Parties in our Heads: Misperceptions About Party Composition and Their Consequences" \(The Journal of Politics, 2018\)
 - [soodoku/partisan_heads_2015](https://github.com/soodoku/partisan_heads_2015) — Replication Materials for "The Partisans in our Heads" \(Ahler and Sood, 2015\)
-- [soodoku/partisan_pareto](https://github.com/soodoku/partisan_pareto) — Pareto Partisan: Are Partisans Willing to Bite Their Purse To Spite The Main Opposing Party?
-- [soodoku/partisan_principled](https://github.com/soodoku/partisan_principled) — Two survey experiments on partisan affect, fair-minded opponents, and biased allies: research note and reproducible analysis.
-- [soodoku/dp_misinformation](https://github.com/soodoku/dp_misinformation) — Deliberation and Misinformation \(Luskin and Sood\). Data, code, and manuscript.
+- [soodoku/mass_opinion](https://github.com/soodoku/mass_opinion) — Replications and cross-study tests of John Zaller’s The Nature and Origins of Mass Opinion
+- [soodoku/partisan_accountability](https://github.com/soodoku/partisan_accountability) — Replication materials for "All in the Eye of the Beholder: Asymmetry in Ideological Accountability" \(The Feeling, Thinking Citizen: Essays in Honor of Milton Lodge, 2018\)
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
